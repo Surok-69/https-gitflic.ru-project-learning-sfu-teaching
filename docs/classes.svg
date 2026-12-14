@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1100" height="690" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1100 690" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1100" height="690"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-690)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="30" y="560" width="270" height="95" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="30" y="623" width="270" height="32" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="101.21600000000001" y="633" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1266) scale(1,-1)">CatalogApplication</text>
+			<text x="40" y="602" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1204) scale(1,-1)">+ Run(args): int</text>
+			<text x="40" y="584" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1168) scale(1,-1)">- repository: CatalogRepository</text>
+			<rect x="415" y="560" width="270" height="95" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="415" y="623" width="270" height="32" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="495.939" y="633" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1266) scale(1,-1)">CatalogImporter</text>
+			<text x="425" y="602" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1204) scale(1,-1)">+ Import(reader, repo): ImportResult</text>
+			<text x="425" y="584" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1168) scale(1,-1)">+ ImportFile(path, repo): ImportResult</text>
+			<rect x="800" y="560" width="270" height="95" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="800" y="623" width="270" height="32" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="888.716" y="633" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1266) scale(1,-1)">ImportMetrics</text>
+			<text x="810" y="602" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1204) scale(1,-1)">+ Measure(...): ImportResult</text>
+			<rect x="30" y="365" width="270" height="105" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="30" y="438" width="270" height="32" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="79.39699999999999" y="448" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,896) scale(1,-1)">&lt;&lt;interface&gt;&gt; IItemParser</text>
+			<text x="40" y="417" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,834) scale(1,-1)">+ Parse(line): CatalogItem</text>
+			<rect x="30" y="210" width="270" height="95" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="30" y="273" width="270" height="32" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="128.817" y="283" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,566) scale(1,-1)">ItemParser</text>
+			<text x="40" y="252" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,504) scale(1,-1)">+ Parse(line): CatalogItem</text>
+			<rect x="415" y="315" width="270" height="140" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="415" y="423" width="270" height="32" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="512.263" y="433" style="font-family: Helvetica-Oblique; font-size: 14px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,866) scale(1,-1)">CatalogItem</text>
+			<text x="425" y="402" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,804) scale(1,-1)">+ Name: string</text>
+			<text x="425" y="384" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,768) scale(1,-1)">+ CreatedOn: DateOnly</text>
+			<text x="425" y="366" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,732) scale(1,-1)">+ ToRecord(): string</text>
+			<rect x="800" y="345" width="270" height="125" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="800" y="438" width="270" height="32" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="872.77" y="448" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,896) scale(1,-1)">CatalogRepository</text>
+			<text x="810" y="417" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,834) scale(1,-1)">+ Add(item), Clear()</text>
+			<text x="810" y="399" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,798) scale(1,-1)">+ GetAll(), RemoveByName(name)</text>
+			<text x="810" y="381" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,762) scale(1,-1)">+ Count: int</text>
+			<rect x="30" y="35" width="270" height="105" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="30" y="108" width="270" height="32" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="138.547" y="118" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,236) scale(1,-1)">FileItem</text>
+			<text x="40" y="87" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,174) scale(1,-1)">+ SizeBytes: long</text>
+			<text x="40" y="69" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,138) scale(1,-1)">+ ToRecord(): string</text>
+			<rect x="415" y="35" width="270" height="105" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="415" y="108" width="270" height="32" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="514.216" y="118" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,236) scale(1,-1)">FolderItem</text>
+			<text x="425" y="87" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,174) scale(1,-1)">+ ItemCount: int</text>
+			<text x="425" y="69" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,138) scale(1,-1)">+ ToRecord(): string</text>
+			<rect x="800" y="35" width="270" height="105" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="800" y="108" width="270" height="32" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="891.831" y="118" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,236) scale(1,-1)">ShortcutItem</text>
+			<text x="810" y="87" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,174) scale(1,-1)">+ Target: string</text>
+			<text x="810" y="69" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,138) scale(1,-1)">+ ToRecord(): string</text>
+			<polyline points="300 620, 415 620" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<path d="M 415,620 L 405,615 Z" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 415,620 L 405,625 Z" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polyline points="300 585, 360 585, 360 680, 940 680, 940 655" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<path d="M 940,655 L 935,665 Z" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 940,655 L 945,665 Z" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polyline points="165 560, 165 470" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<path d="M 165,470 L 160,480 Z" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 165,470 L 170,480 Z" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polyline points="550 560, 550 510, 165 510, 165 470" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<path d="M 165,470 L 160,480 Z" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 165,470 L 170,480 Z" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polyline points="685 585, 740 585, 740 435, 800 435" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<path d="M 800,435 L 790,430 Z" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 800,435 L 790,440 Z" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polyline points="165 305, 165 365" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polygon points="165 365, 171 352, 159 352" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polyline points="300 255, 350 255, 350 380, 415 380" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<path d="M 415,380 L 405,375 Z" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 415,380 L 405,385 Z" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="358" y="388" style="font-family: Helvetica; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,776) scale(1,-1)">creates</text>
+			<polyline points="800 380, 685 380" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd;"/>
+			<path d="M 685,380 L 695,385 Z" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 685,380 L 695,375 Z" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="800 380, 790 386, 780 380, 790 374" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="717" y="390" style="font-family: Times-Roman; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,780) scale(1,-1)">0..*</text>
+			<polyline points="165 140, 165 175, 500 175, 500 315" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="500 315, 506 302, 494 302" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polyline points="550 140, 550 315" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="550 315, 556 302, 544 302" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polyline points="935 140, 935 175, 600 175, 600 315" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="600 315, 606 302, 594 302" style="stroke: rgb(12%,16%,21%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,26 @@
+Top 25 Functions (Inclusive)                                                  Inclusive           Exclusive           
+1.  (Non-Activities)                                                          100%                0%                  
+2.  Threads                                                                   100%                0%                  
+3.  Cli!Program.<Main>$(class System.String[])                                97.02%              0.21%               
+4.  CatalogApplication.Run(class System.String[])                             96.44%              0%                  
+5.  CatalogApplication.Import(class System.String,class System.String)        96.44%              0.2%                
+6.  ImportMetrics.Measure(class FileCatalog.Core.CatalogImporter,class Fil    96.23%              0.2%                
+7.  CatalogImporter.Import(class System.IO.TextReader,class FileCatalog.Co    95.84%              15.04%              
+8.  CatalogImporter.ImportFile(class System.String,class FileCatalog.Core.    95.84%              0%                  
+9.  RecordTokenizer.Read(class System.String)                                 26.1%               17.89%              
+10. DateTimeParse.DoStrictParse(value class System.ReadOnlySpan`1<wchar>,v    25.51%              20.33%              
+11. StreamReader.ReadLine()                                                   18.86%              0.21%               
+12. StreamReader.ReadBuffer()                                                 15.2%               0%                  
+13. OSFileStreamStrategy.Read(value class System.Span`1<unsigned int8>)       12.87%              5.7%                
+14. BufferedFileStreamStrategy.ReadSpan(value class System.Span`1<unsigned    9.61%               0%                  
+15. RecordTokenizer.ReadToken(class System.String,int32&)                     7.83%               7.01%               
+16. CoreLib!Interop+Sys.PRead(class System.Runtime.InteropServices.SafeHan    7.17%               7.17%               
+17. RandomAccess.ReadAtOffset(class Microsoft.Win32.SafeHandles.SafeFileHa    7.17%               0%                  
+18. DateTimeParse.ParseByFormat(value class System.__DTString&,value class    5.18%               1.42%               
+19. SpanHelpers.NonPackedContainsValueType(!!0&,!!0,int32)                    3.49%               3.49%               
+20. BufferedFileStreamStrategy.Read(unsigned int8[],int32,int32)              3.26%               0%                  
+21. Number.TryParseBinaryIntegerStyle(value class System.ReadOnlySpan`1<!!    3.09%               3.09%               
+22. .cctor()                                                                  2.98%               0%                  
+23. EventSource.InitializeDefaultEventSources()                               2.98%               0%                  
+24. EventSource.Initialize(value class System.Guid,class System.String,cla    2.98%               0%                  
+25. DateTimeParse.ParseDigits(value class System.__DTString&,int32,int32,i    2.97%               2.97%               

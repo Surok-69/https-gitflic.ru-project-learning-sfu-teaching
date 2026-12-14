@@ -1,0 +1,56 @@
+@startuml
+skinparam classAttributeIconSize 0
+abstract class CatalogItem {
+  +Name: string
+  +CreatedOn: DateOnly
+  +ToRecord(): string
+}
+class FileItem {
+  +SizeBytes: long
+}
+class FolderItem {
+  +ItemCount: int
+}
+class ShortcutItem {
+  +Target: string
+}
+class ItemParser {
+  +Parse(line): CatalogItem
+}
+interface IItemParser {
+  +Parse(line): CatalogItem
+}
+class CatalogRepository {
+  +Count: int
+  +Add(item)
+  +GetAll(): IReadOnlyList
+  +RemoveByName(name): int
+  +Clear()
+}
+class CatalogImporter {
+  +Import(reader, repository): ImportResult
+  +ImportFile(path, repository): ImportResult
+}
+class CatalogApplication {
+  +Run(args): int
+}
+class ImportMetrics
+class ImportResult
+class ImportError
+class ItemFormatException
+CatalogItem <|-- FileItem
+CatalogItem <|-- FolderItem
+CatalogItem <|-- ShortcutItem
+CatalogRepository o-- "0..*" CatalogItem
+ItemParser ..> CatalogItem : создаёт
+ItemParser ..> ItemFormatException : сообщает ошибку
+IItemParser <|.. ItemParser
+CatalogImporter --> IItemParser
+CatalogImporter ..> CatalogRepository
+CatalogImporter ..> ImportResult
+ImportResult o-- "0..*" ImportError
+CatalogApplication --> CatalogRepository
+CatalogApplication --> ItemParser
+CatalogApplication ..> CatalogImporter
+CatalogApplication ..> ImportMetrics
+@enduml

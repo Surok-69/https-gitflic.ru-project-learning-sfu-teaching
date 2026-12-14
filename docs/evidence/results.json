@@ -1,0 +1,96 @@
+{
+  "Tests": 67,
+  "Failed": 0,
+  "LineCoverage": "97.3%",
+  "BranchCoverage": "96.4%",
+  "WarningsBefore": 4,
+  "WarningsAfter": 0,
+  "BaselineDefects": 6,
+  "Profile": {
+    "Rows": 1000000,
+    "RunsPerVersion": 3,
+    "BeforeMedianMs": 729.5273,
+    "AfterMedianMs": 571.8208,
+    "BeforeMedianAllocatedBytes": 488789648,
+    "AfterMedianAllocatedBytes": 448979000,
+    "Before": [
+      {
+        "Added": 1000000,
+        "Invalid": 0,
+        "ElapsedMilliseconds": 729.5273,
+        "CpuMilliseconds": 795.328,
+        "AllocatedBytes": 488789648,
+        "ManagedHeapBytes": 238861224,
+        "WorkingSetBytes": 192823296,
+        "Gen0Collections": 79,
+        "Gen1Collections": 30,
+        "Gen2Collections": 5
+      },
+      {
+        "Added": 1000000,
+        "Invalid": 0,
+        "ElapsedMilliseconds": 728.8241,
+        "CpuMilliseconds": 790.924,
+        "AllocatedBytes": 488789624,
+        "ManagedHeapBytes": 238846528,
+        "WorkingSetBytes": 192724992,
+        "Gen0Collections": 79,
+        "Gen1Collections": 30,
+        "Gen2Collections": 5
+      },
+      {
+        "Added": 1000000,
+        "Invalid": 0,
+        "ElapsedMilliseconds": 730.526,
+        "CpuMilliseconds": 791.447,
+        "AllocatedBytes": 488790712,
+        "ManagedHeapBytes": 238859776,
+        "WorkingSetBytes": 192823296,
+        "Gen0Collections": 79,
+        "Gen1Collections": 30,
+        "Gen2Collections": 5
+      }
+    ],
+    "After": [
+      {
+        "Added": 1000000,
+        "Invalid": 0,
+        "ElapsedMilliseconds": 590.3006,
+        "CpuMilliseconds": 642.291,
+        "AllocatedBytes": 448979104,
+        "ManagedHeapBytes": 236904192,
+        "WorkingSetBytes": 194068480,
+        "Gen0Collections": 73,
+        "Gen1Collections": 28,
+        "Gen2Collections": 5
+      },
+      {
+        "Added": 1000000,
+        "Invalid": 0,
+        "ElapsedMilliseconds": 571.8208,
+        "CpuMilliseconds": 631.126,
+        "AllocatedBytes": 448979000,
+        "ManagedHeapBytes": 237044280,
+        "WorkingSetBytes": 194166784,
+        "Gen0Collections": 73,
+        "Gen1Collections": 28,
+        "Gen2Collections": 5
+      },
+      {
+        "Added": 1000000,
+        "Invalid": 0,
+        "ElapsedMilliseconds": 568.4004,
+        "CpuMilliseconds": 627.169,
+        "AllocatedBytes": 448979000,
+        "ManagedHeapBytes": 237044280,
+        "WorkingSetBytes": 194347008,
+        "Gen0Collections": 73,
+        "Gen1Collections": 28,
+        "Gen2Collections": 5
+      }
+    ]
+  },
+  "CounterRows": 2000000,
+  "CounterEvents": 15,
+  "ObservedWorkingSetBytes": 318210048
+}

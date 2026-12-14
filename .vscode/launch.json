@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Каталог файлов (Debug)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "Собрать Debug",
+      "program": "${workspaceFolder}/src/FileCatalog.Cli/bin/Debug/net10.0/FileCatalog.Cli.dll",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": []
+    }
+  ]
+}

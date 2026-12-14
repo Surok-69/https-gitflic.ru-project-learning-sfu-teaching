@@ -1,0 +1,16 @@
+Top 15 Functions (Inclusive)                                                  Inclusive           Exclusive
+1.  (Non-Activities)                                                          100%                0%
+2.  Threads                                                                   100%                0%
+3.  Cli!Program.<Main>$(class System.String[])                                97.64%              0%
+4.  CatalogApplication.Run(class System.String[])                             97.24%              0%
+5.  CatalogApplication.Import(class System.String,class System.String)        97.24%              0.2%
+6.  ImportMetrics.Measure(class FileCatalog.Core.CatalogImporter,class Fil    97.04%              0%
+7.  CatalogImporter.ImportFile(class System.String,class FileCatalog.Core.    96.84%              0%
+8.  CatalogImporter.Import(class System.IO.TextReader,class FileCatalog.Co    96.84%              13.26%
+9.  RecordTokenizer.Read(class System.String)                                 31.74%              8.34%
+10. StreamReader.ReadLine()                                                   20.89%              0.61%
+11. DateTimeParse.DoStrictParse(value class System.ReadOnlySpan`1<wchar>,v    20.34%              12.5%
+12. RecordTokenizer.ReadToken(class System.String,int32&)                     19.6%               16.16%
+13. StreamReader.ReadBuffer()                                                 16.14%              0%
+14. OSFileStreamStrategy.Read(value class System.Span`1<unsigned int8>)       15.53%              7.1%
+15. BufferedFileStreamStrategy.ReadSpan(value class System.Span`1<unsigned    10.89%              0%

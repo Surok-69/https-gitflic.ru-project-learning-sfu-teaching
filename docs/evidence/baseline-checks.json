@@ -1,0 +1,58 @@
+[
+  {
+    "Scenario": "ISO-дата из методички",
+    "ExpectedAccepted": true,
+    "ActualAccepted": false,
+    "DefectReproduced": true,
+    "Exception": "FormatException"
+  },
+  {
+    "Scenario": "Отрицательный размер",
+    "ExpectedAccepted": false,
+    "ActualAccepted": true,
+    "DefectReproduced": true,
+    "Exception": null
+  },
+  {
+    "Scenario": "Отрицательное количество",
+    "ExpectedAccepted": false,
+    "ActualAccepted": true,
+    "DefectReproduced": true,
+    "Exception": null
+  },
+  {
+    "Scenario": "Пустое имя",
+    "ExpectedAccepted": false,
+    "ActualAccepted": true,
+    "DefectReproduced": true,
+    "Exception": null
+  },
+  {
+    "Scenario": "Незакрытые кавычки пути",
+    "ExpectedAccepted": false,
+    "ActualAccepted": false,
+    "DefectReproduced": false,
+    "Exception": "FormatException"
+  },
+  {
+    "Scenario": "Лишние поля после кавычек",
+    "ExpectedAccepted": false,
+    "ActualAccepted": true,
+    "DefectReproduced": true,
+    "Exception": null
+  },
+  {
+    "Scenario": "Файл больше 2 ГиБ",
+    "ExpectedAccepted": true,
+    "ActualAccepted": false,
+    "DefectReproduced": true,
+    "Exception": "OverflowException"
+  },
+  {
+    "Scenario": "Старая корректная запись",
+    "ExpectedAccepted": true,
+    "ActualAccepted": true,
+    "DefectReproduced": false,
+    "Exception": null
+  }
+]

@@ -1,0 +1,16 @@
+Top 15 Functions (Inclusive)                                                  Inclusive           Exclusive
+1.  (Non-Activities)                                                          100%                0%
+2.  Threads                                                                   100%                0%
+3.  Cli!Program.<Main>$(class System.String[])                                97.53%              0%
+4.  CatalogApplication.Run(class System.String[])                             97.12%              0%
+5.  CatalogApplication.Import(class System.String,class System.String)        97.12%              0.21%
+6.  ImportMetrics.Measure(class FileCatalog.Core.CatalogImporter,class Fil    96.92%              0.16%
+7.  CatalogImporter.ImportFile(class System.String,class FileCatalog.Core.    96.55%              0.21%
+8.  CatalogImporter.Import(class System.IO.TextReader,class FileCatalog.Co    96.35%              3.19%
+9.  StreamReader.ReadLine()                                                   78.06%              0.2%
+10. StreamReader.ReadBuffer()                                                 75.21%              0%
+11. OSFileStreamStrategy.Read(value class System.Span`1<unsigned int8>)       63.66%              34.77%
+12. BufferedFileStreamStrategy.ReadSpan(value class System.Span`1<unsigned    50.21%              0%
+13. RandomAccess.ReadAtOffset(class Microsoft.Win32.SafeHandles.SafeFileHa    39.01%              10.12%
+14. CoreLib!Interop+Sys.PRead(class System.Runtime.InteropServices.SafeHan    28.89%              28.89%
+15. BufferedFileStreamStrategy.Read(unsigned int8[],int32,int32)              23.57%              0%

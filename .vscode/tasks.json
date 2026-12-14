@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Собрать Debug", "type": "process", "command": "dotnet", "args": ["build", "FileCatalog.sln"], "problemMatcher": "$msCompile", "group": { "kind": "build", "isDefault": true } },
+    { "label": "Собрать Release", "type": "process", "command": "dotnet", "args": ["build", "FileCatalog.sln", "-c", "Release"], "problemMatcher": "$msCompile" },
+    { "label": "Запустить тесты", "type": "process", "command": "dotnet", "args": ["test", "FileCatalog.sln", "-c", "Release"], "problemMatcher": "$msCompile", "group": "test" },
+    { "label": "Построить документацию", "type": "shell", "command": "dotnet tool restore && dotnet docfx docs/docfx.json", "problemMatcher": [] }
+  ]
+}
