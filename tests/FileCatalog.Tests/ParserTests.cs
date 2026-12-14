@@ -61,11 +61,23 @@ public sealed class ParserTests
         Assert.ThrowsException<ItemFormatException>(() => _parser.Parse(line));
 
     [TestMethod]
-    public void ParserPreservesAllFilePropertiesAndSupportsLargeFiles()
+    public void ParserTrimsFileName()
     {
         var item = (FileItem)_parser.Parse("F \" большой файл \" 2024.02.29 4294967296");
         Assert.AreEqual("большой файл", item.Name);
+    }
+
+    [TestMethod]
+    public void ParserPreservesFileDate()
+    {
+        var item = (FileItem)_parser.Parse("F \" большой файл \" 2024.02.29 4294967296");
         Assert.AreEqual(new DateOnly(2024, 2, 29), item.CreatedOn);
+    }
+
+    [TestMethod]
+    public void ParserSupportsLargeFileSize()
+    {
+        var item = (FileItem)_parser.Parse("F \" большой файл \" 2024.02.29 4294967296");
         Assert.AreEqual(4294967296L, item.SizeBytes);
     }
 
