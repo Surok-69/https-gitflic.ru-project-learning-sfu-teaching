@@ -1,0 +1,12 @@
+{
+  "Added": 1000000,
+  "Invalid": 0,
+  "ElapsedMilliseconds": 583.9482,
+  "CpuMilliseconds": 642.095,
+  "AllocatedBytes": 448979088,
+  "ManagedHeapBytes": 232588688,
+  "WorkingSetBytes": 189054976,
+  "Gen0Collections": 73,
+  "Gen1Collections": 27,
+  "Gen2Collections": 5
+}
